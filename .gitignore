@@ -1,0 +1,15 @@
+*.rds
+*.RData
+.Rhistory
+.Rproj.user/
+/*.csv
+*.xlsx
+*.gz
+*.zip
+data/*
+!data/README.md
+R first/
+
+paper/
+repo_setup.R
+/environment.txt
